@@ -1,0 +1,6 @@
+===== BAO CAO QUAN LY DIEM =====
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 9.25
+Ma sinh vien: SV03
+Ho ten: Le Cuong
+Xep loai: Giỏi
